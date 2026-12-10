@@ -13,7 +13,7 @@
 2. 1일차에 「[작업 저장소와 칸반 보드 준비 가이드](guides/repo-board-setup-guide.md)」를 따라 다음을 준비합니다.
    - 비공개(Private) 저장소 `dx-project`를 만듭니다.
    - 같은 이름의 칸반 보드를 만듭니다.
-   - 저장소와 보드 모두에 강사 GitHub 아이디 `wild-mental`을 초대합니다.
+   - 저장소와 보드 모두에 강사 GitHub 아이디 `wild-mental`을 초대합니다. 보드에는 짝(팀이면 팀원)도 초대하고, 보드 초대는 모두 **Write** 권한으로 합니다. 짝 체크인 기록은 짝이 내 보드에 씁니다.
 3. [칸반 보드 기록 예시](https://github.com/users/wild-mental/projects/27)를 열어 기록이 어떤 모양인지 봅니다. 2일차 오후의 보드 모습입니다.
 4. 매일 아침과 마감에 「[칸반 보드 기록과 점검 가이드](guides/kanban-board-guide.md)」대로 기록하고 점검합니다.
 
@@ -32,7 +32,7 @@
 
 | 일차 | 주제 | 오늘의 완료 기준 | 양식 · 가이드 |
 |---|---|---|---|
-| 1일차 12/17 (목) | 주제 정하기 · 조사 계획 | 개인 주제와 서비스 한 줄이 정해지고, 인터뷰·설문 문항이 준비됨. 저장소와 보드에 `wild-mental` 초대 완료. **점검 지점 ① 주제** | [프로젝트 계획서](templates/01-project-plan.md) · [조사 설계](templates/02-research-plan.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
+| 1일차 12/17 (목) | 주제 정하기 · 조사 계획 | 개인 주제와 서비스 한 줄이 정해지고, 인터뷰·설문 문항이 준비됨. 저장소와 보드에 `wild-mental` 초대, 보드에 짝을 Write로 초대 완료. **점검 지점 ① 주제** | [프로젝트 계획서](templates/01-project-plan.md) · [조사 설계](templates/02-research-plan.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
 | 2일차 12/18 (금) | 사용자 조사 · 분석 | 수강생끼리 서로 인터뷰·설문을 마치고, 친화도 분석으로 인사이트를 묶어 문제정의문을 확정함 | [조사 결과 요약](templates/03-research-summary.md) · [문제정의문](templates/04-problem-statement.md) |
 | 3일차 12/21 (월) | 여정 · IA · 요구사항 | 고객여정 개선안, 도메인 모델(개념 스키마)과 용어집, MoSCoW 요구사항표가 서로 같은 이름으로 이어짐. **점검 지점 ② IA** | [고객여정 개선안](templates/05-journey-map.md) · [도메인 모델과 용어집](templates/06-domain-model.md) · [요구사항표](templates/07-requirements.md) |
 | 4일차 12/22 (화) | 프로토타입 v1 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐. **점검 지점 ③ 프로토타입 v1** | [유저플로우](templates/08-user-flow.md) · [프로토타입 단계별 목표와 검토 기준](guides/prototype-criteria-guide.md) |
@@ -91,5 +91,6 @@
 | 2026-12-11 | 「작업 저장소와 칸반 보드 준비 가이드」의 보드 설정 위치를 실제 화면에 맞게 고쳤습니다(Danger zone의 Visibility, 왼쪽 메뉴 Manage access · Fields, Short description) |
 | 2026-12-11 | 「작업 저장소와 칸반 보드 준비 가이드」에 예시 보드를 복사해서 시작하는 방법과 보드 소개(Short description · README) 쓰는 법을 더했습니다 |
 | 2026-12-11 | 「칸반 보드 기록과 점검 가이드」의 Status update 남기는 순서를 실제 화면에 맞게 고쳤습니다(Add status update 버튼 위치, Status · Start date 버튼, Save update) |
+| 2026-12-11 | 보드에 강사와 짝을 **Write** 권한으로 초대하도록 바꿨습니다. 짝 체크인 기록은 짝이 내 보드에 씁니다(준비 가이드 · 칸반 보드 가이드) |
 
 [templates]: https://github.com/wild-mental/ax-wave-dx-project-wildmental/tree/main/templates

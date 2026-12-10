@@ -5,7 +5,7 @@
 - 산출물을 올리는 **비공개 저장소** `dx-project`
 - 할 일과 진행 상황을 기록하는 **칸반 보드** `dx-project`
 
-두 곳 모두 강사 GitHub 아이디 `wild-mental`을 초대합니다. 팀으로 진행한다면 **팀에서 한 사람만** 저장소와 보드를 만들고, 팀원과 `wild-mental`을 함께 초대합니다.
+두 곳 모두 강사 GitHub 아이디 `wild-mental`을 초대합니다. 보드에는 **짝**도 초대합니다. 보드에 초대하는 사람은 모두 **Write** 권한으로 둡니다. 팀으로 진행한다면 **팀에서 한 사람만** 저장소와 보드를 만들고, 팀원과 `wild-mental`을 함께 초대합니다.
 
 ## 1. 비공개 저장소 만들기
 
@@ -64,7 +64,11 @@
 보드 오른쪽 위 **…** → **Settings**를 엽니다. 이 **Project settings** 화면에서 다음을 합니다.
 
 1. 맨 아래 **Danger zone**의 **Visibility**가 **Private**인지 확인합니다.
-2. 왼쪽 메뉴 **Manage access**에서 `wild-mental`을 초대합니다. 팀이라면 팀원도 초대하고, 팀원의 권한은 **Write**로 둡니다.
+2. 왼쪽 메뉴 **Manage access**의 **Invite collaborators**에서 아래 사람을 찾아 역할을 **Write**로 고르고 **Invite**를 누릅니다.
+   - 강사 `wild-mental`
+   - 개인 프로젝트: **짝**. 짝이 정해지면 바로 초대합니다. 짝도 내 아이디를 자기 보드에 Write로 초대합니다. 짝 체크인 기록은 짝이 내 보드에 남기기 때문입니다.
+   - 팀 프로젝트: 팀원 모두
+   - Write는 보드를 보고 고칠 수 있는 권한입니다. 짝은 내 보드에서 **점검 기록(Status update)만 쓰고, 카드는 옮기거나 고치지 않습니다.**
 3. 보드 소개(project details)를 씁니다. 두 칸이 있습니다.
    - **Short description:** 한 줄 소개입니다. 예: `[여기에 서비스 한 줄 입력] · DX 프로젝트 칸반 보드`
    - **README:** 보드를 처음 여는 사람이 읽을 안내문입니다. **Write** 탭에 아래 틀을 붙여 넣고 자리표시를 바꾼 뒤, **Preview** 탭에서 모양을 확인합니다.
@@ -99,7 +103,8 @@
 ## 확인
 
 - [ ] 저장소 `dx-project`가 **Private**이고, Collaborators에 `wild-mental`이 있습니다 (팀이면 팀원도)
-- [ ] 보드 `dx-project`가 **Private**이고, Manage access에 `wild-mental`이 있습니다 (팀이면 팀원도)
+- [ ] 보드 `dx-project`가 **Private**이고, Manage access에 `wild-mental`과 짝(팀이면 팀원)이 **Write**로 있습니다
+- [ ] 짝의 보드에도 내가 Write로 초대되어 있습니다 (개인 프로젝트)
 - [ ] 보드에 `일차` 칸이 있고, 카드에 보입니다
 - [ ] 보드 Settings에 Short description과 README가 저장되어 있습니다
 - [ ] 저장소의 Projects 탭에 보드가 연결되어 있습니다
@@ -114,4 +119,6 @@
 | `wild-mental`을 찾을 수 없음 | 아이디의 철자와 가운데 하이픈(-)을 확인합니다 |
 | 초대했는데 강사가 못 본다고 함 | 저장소 Collaborators와 보드 Manage access에 **둘 다** 초대했는지 확인합니다 |
 | 팀원이 카드를 옮기지 못함 | 보드 Manage access에서 팀원의 권한이 Write인지 확인합니다 |
+| 짝이 내 보드에 Status update를 쓰지 못함 | 보드 Manage access에서 짝의 역할이 Read가 아니라 **Write**인지 확인합니다. 초대를 보낸 뒤 짝이 초대를 받아들였는지도 확인합니다 |
+| 짝이 실수로 내 카드를 옮김 | 카드를 원래 열로 되돌립니다. 짝은 점검 기록만 쓰기로 다시 약속합니다 |
 | 실수로 Public으로 만듦 | 저장소는 Settings 맨 아래 **Change visibility**, 보드는 Settings 맨 아래 Danger zone의 **Visibility**에서 Private으로 바꿉니다 |
