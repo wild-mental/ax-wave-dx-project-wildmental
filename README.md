@@ -88,5 +88,6 @@
 | 날짜 | 바뀐 것 |
 |---|---|
 | 2026-12-11 | 자료실을 열었습니다. 하루의 흐름, 일차별 할 일과 양식 11개, 가이드 4개, 칸반 보드 기록 예시를 올렸습니다 |
+| 2026-12-11 | 「작업 저장소와 칸반 보드 준비 가이드」의 보드 설정 위치를 실제 화면에 맞게 고쳤습니다(Danger zone의 Visibility, 왼쪽 메뉴 Manage access · Fields, Short description) |
 
 [templates]: https://github.com/wild-mental/ax-wave-dx-project-wildmental/tree/main/templates

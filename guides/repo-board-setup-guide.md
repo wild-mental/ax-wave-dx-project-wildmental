@@ -29,10 +29,11 @@
 1. github.com 오른쪽 위 내 사진 → **Your projects** → **New project**를 누릅니다.
 2. 처음부터 만드는 보기 가운데 **Board**를 고릅니다. 이름은 `dx-project`로 적고 **Create project**를 누릅니다.
 3. 열 세 개(Todo · In Progress · Done)가 생깁니다. 열 이름은 그대로 둡니다.
-4. 보드 오른쪽 위 **…** → **Settings**에서 다음 두 가지를 합니다.
-   - **Visibility**가 **Private**인지 확인합니다.
-   - **Manage access → Invite collaborators**에서 `wild-mental`을 초대합니다. 팀이라면 팀원도 초대하고, 팀원의 권한은 **Write**로 둡니다.
-5. 같은 Settings의 **Custom fields**에서 새 칸을 만듭니다.
+4. 보드 오른쪽 위 **…** → **Settings**를 엽니다. Project settings 화면에서 다음을 합니다.
+   - 맨 아래 **Danger zone**의 **Visibility**가 **Private**인지 확인합니다.
+   - 왼쪽 메뉴 **Manage access**에서 `wild-mental`을 초대합니다. 팀이라면 팀원도 초대하고, 팀원의 권한은 **Write**로 둡니다.
+   - **Short description**에 한 줄 소개를 적고 **Save changes**를 누릅니다. 예: `[여기에 서비스 한 줄 입력] · DX 프로젝트 칸반 보드`
+5. 같은 Settings 화면 왼쪽 메뉴 **Fields** 옆 **+**를 눌러 새 칸을 만듭니다.
    - 이름은 `일차`, 종류는 **Single select**로 합니다.
    - 선택지는 `1일차 12/17` · `2일차 12/18` · `3일차 12/21` · `4일차 12/22` · `5일차 12/23` · `6일차 12/28` · `7일차 12/29` 일곱 개입니다.
 6. 보드로 돌아와 오른쪽 위 **View** → **Fields**에서 `일차`를 켭니다. 카드마다 일차가 보입니다.
@@ -63,4 +64,4 @@
 | `wild-mental`을 찾을 수 없음 | 아이디의 철자와 가운데 하이픈(-)을 확인합니다 |
 | 초대했는데 강사가 못 본다고 함 | 저장소 Collaborators와 보드 Manage access에 **둘 다** 초대했는지 확인합니다 |
 | 팀원이 카드를 옮기지 못함 | 보드 Manage access에서 팀원의 권한이 Write인지 확인합니다 |
-| 실수로 Public으로 만듦 | 저장소는 Settings 맨 아래 **Change visibility**, 보드는 Settings의 **Visibility**에서 Private으로 바꿉니다 |
+| 실수로 Public으로 만듦 | 저장소는 Settings 맨 아래 **Change visibility**, 보드는 Settings 맨 아래 Danger zone의 **Visibility**에서 Private으로 바꿉니다 |
