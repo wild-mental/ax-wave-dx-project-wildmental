@@ -40,7 +40,7 @@
 | 일자 | 할일 | 오늘의 완료 기준 | 프로젝트 진행 단계별 제출물 | 양식 · 가이드 |
 |---|---|---|---|---|
 | 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 프로젝트 주제와 서비스 한 줄이 정해지고, 사용자 조사 인터뷰 · 설문 문항이 준비됨. 11:30까지 저장소 README에 프로젝트 타이틀과 간략 설명을 올림. 저장소와 보드에 `wild-mental` 초대. 강사가 체크인 조를 편성해 알려 주면 조원끼리 서로의 보드에 Write로 초대하고, 17:40에 첫 하루 일과 마무리 조별 체크인을 함 | 저장소 README(11:30), `01`, `02`(문항까지) | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) · [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
-| 12/18 (금) | 사용자 조사 수행 · 분석 | 동료 수강생 대상 사용자 조사 인터뷰 · 설문(필요하면 AI 가상 인터뷰로 대체)을 마치고, 친화도 분석으로 인사이트를 묶어 문제정의문을 확정함 | `02`(인터뷰 원기록까지), `03`, `04` | [사용자 조사 친화도 분석과 인사이트](templates/03-research-affinity-insights.md) · [문제정의문과 근거](templates/04-problem-statement.md) |
+| 12/18 (금) | 사용자 조사 수행 · 분석 | 동료 수강생 대상 사용자 조사 인터뷰 · 설문(필요하면 AI 가상 인터뷰로 대체)을 마치고, 조사 사실을 비슷한 것끼리 묶는 사실 묶기 분석으로 인사이트를 찾고 문제정의문을 확정함 | `02`(인터뷰 원기록까지), `03`, `04` | [사용자 조사 사실 묶기와 인사이트](templates/03-research-fact-grouping-insights.md) · [문제정의문과 근거](templates/04-problem-statement.md) |
 | 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | 고객여정 개선안, 도메인 모델(개념 스키마)과 용어 대조표, MoSCoW 요구사항 우선순위표가 서로 같은 이름으로 이어짐 | `05`, `06`, `07` | [고객여정 개선안 (As-Is → To-Be)](templates/05-customer-journey-asis-tobe.md) · [정보 구조(IA) 모델 · 언어 정의서](templates/06-ia-model-language.md) · [요구사항 우선순위표](templates/07-requirements-moscow.md) |
 | 12/22 (화) | 프로토타입 v1 버전 만들기 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐 | `08`, `09`(화면 시안 비교 · v1 버전 공유 링크) | [유저플로우와 길찾기 진입점 (정보 구조 C층)](templates/08-user-flow-navigation.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
 | 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 만들기 | 색 · 글자 · UI 컴포넌트 규칙이 적용되고, 데이터 상태별 안내 화면(데이터가 없을 때 · 오류가 났을 때 · 처리가 끝났을 때)이 보강됨. 칸반 보드에 **12/28 재가동 할 일 카드**를 남김 | `09`(v2 버전 공유 링크), `10`(과업 시나리오 초안) | [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) · [칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)의 「연휴 전 하루 일과 마무리」 |
@@ -61,7 +61,7 @@
 |---|---|---|
 | `01-project-topic-scope.md` | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) | 12/17 (목) |
 | `02-user-research-questions-notes.md` | [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) | 12/17~12/18 |
-| `03-research-affinity-insights.md` | [사용자 조사 친화도 분석과 인사이트](templates/03-research-affinity-insights.md) | 12/18 (금) |
+| `03-research-fact-grouping-insights.md` | [사용자 조사 사실 묶기와 인사이트](templates/03-research-fact-grouping-insights.md) | 12/18 (금) |
 | `04-problem-statement.md` | [문제정의문과 근거](templates/04-problem-statement.md) | 12/18 (금) |
 | `05-customer-journey-asis-tobe.md` | [고객여정 개선안 (As-Is → To-Be)](templates/05-customer-journey-asis-tobe.md) | 12/21 (월) |
 | `06-ia-model-language.md` | [정보 구조(IA) 모델 · 언어 정의서](templates/06-ia-model-language.md) | 12/21 (월) |

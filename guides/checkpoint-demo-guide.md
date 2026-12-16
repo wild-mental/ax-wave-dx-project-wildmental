@@ -7,7 +7,7 @@
 | 일자 | 진행 단계 | 그날의 제출물 |
 |---|---|---|
 | 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 저장소 README(프로젝트 타이틀 · 간략 설명, 11:30까지), `01-project-topic-scope.md`, `02-user-research-questions-notes.md`(1~6절: 조사 방법 · 인터뷰 문항 · 설문 문항) |
-| 12/18 (금) | 사용자 조사 수행 · 분석 | `02-user-research-questions-notes.md`(7절 인터뷰 원기록까지), `03-research-affinity-insights.md`, `04-problem-statement.md` |
+| 12/18 (금) | 사용자 조사 수행 · 분석 | `02-user-research-questions-notes.md`(7절 인터뷰 원기록까지), `03-research-fact-grouping-insights.md`, `04-problem-statement.md` |
 | 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | `05-customer-journey-asis-tobe.md`, `06-ia-model-language.md`, `07-requirements-moscow.md` |
 | 12/22 (화) | 프로토타입 v1 버전 | `08-user-flow-navigation.md`, `09-prototype-versions.md`(화면 시안 비교 · v1 버전 프로토타입 공유 링크) |
 | 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 | `09-prototype-versions.md`(v2 버전 프로토타입 공유 링크 추가), `10-cross-usability-test-fixes.md`(1절 과업 시나리오 초안) |

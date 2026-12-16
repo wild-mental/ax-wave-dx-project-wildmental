@@ -8,7 +8,7 @@ DX 프로젝트에서 쓰는 산출물 양식 12개입니다. 모두 `[여기에
 |---|---|---|
 | `01-project-topic-scope.md` | [프로젝트 주제 · 범위 정의서](01-project-topic-scope.md) | 12/17 (목) |
 | `02-user-research-questions-notes.md` | [사용자 조사 문항과 인터뷰 원기록](02-user-research-questions-notes.md) | 12/17~12/18 |
-| `03-research-affinity-insights.md` | [사용자 조사 친화도 분석과 인사이트](03-research-affinity-insights.md) | 12/18 (금) |
+| `03-research-fact-grouping-insights.md` | [사용자 조사 사실 묶기와 인사이트](03-research-fact-grouping-insights.md) | 12/18 (금) |
 | `04-problem-statement.md` | [문제정의문과 근거](04-problem-statement.md) | 12/18 (금) |
 | `05-customer-journey-asis-tobe.md` | [고객여정 개선안 (As-Is → To-Be)](05-customer-journey-asis-tobe.md) | 12/21 (월) |
 | `06-ia-model-language.md` | [정보 구조(IA) 모델 · 언어 정의서](06-ia-model-language.md) | 12/21 (월) |
