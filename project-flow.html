@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DX 프로젝트 작업 흐름</title>
+<base target="_top">
 <meta name="description" content="DX 프로젝트 7일 동안의 날짜별 할 일과 프로젝트 진행 단계별 제출물 전체 이름">
 <style>
 :root {
@@ -58,7 +59,7 @@ header p { margin: 6px 0 0; color: var(--muted); overflow-wrap: anywhere; }
 .legend li.final::before { background: var(--amber-soft); border-color: var(--amber); }
 
 /* timeline */
-.flow { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+.flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
 .day, .holiday { position: relative; }
 .card {
   background: var(--surface);
@@ -87,6 +88,7 @@ header p { margin: 6px 0 0; color: var(--muted); overflow-wrap: anywhere; }
 .final .subs a { border-bottom-color: color-mix(in srgb, var(--amber) 45%, transparent); }
 .holiday .card { background: transparent; border: 1px dashed var(--gap); color: var(--muted); justify-content: center; text-align: center; font-size: 13px; }
 .holiday strong { display: block; color: var(--ink); font-size: 14px; }
+.holiday br { display: none; }
 
 /* phone: vertical line on the left */
 .flow { padding-left: 22px; }
@@ -101,19 +103,22 @@ header p { margin: 6px 0 0; color: var(--muted); overflow-wrap: anywhere; }
 }
 .final::after { border-color: var(--amber); }
 
-/* wide: horizontal flow */
-@media (min-width: 1000px) {
+/* wide: horizontal flow, scrolls sideways inside its own box when narrower than the 7 days */
+.scroller { margin: 28px 0 0; }
+@media (min-width: 700px) {
+  .scroller { overflow-x: auto; padding-bottom: 8px; scrollbar-width: thin; }
   .flow {
-    padding-left: 0; padding-top: 30px;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) 64px repeat(2, minmax(0, 1fr));
+    margin: 0; padding-left: 0; padding-top: 30px;
+    grid-template-columns: repeat(5, minmax(190px, 1fr)) 60px repeat(2, minmax(190px, 1fr));
     gap: 12px;
   }
   .day::before, .holiday::before { left: 0; right: -12px; top: -22px; bottom: auto; width: auto; height: 2px; margin: 0; }
   .holiday::before { background: repeating-linear-gradient(90deg, var(--gap) 0 6px, transparent 6px 11px); }
   .final::before { right: 0; }
   .day::after { left: 50%; top: -28px; margin-left: -7px; width: 14px; height: 14px; }
-  .holiday .card { writing-mode: vertical-rl; padding: 10px 6px; }
-  .holiday strong { display: inline; }
+  .holiday .card { padding: 12px 4px; font-size: 12px; line-height: 1.5; height: auto; }
+  .holiday strong { font-size: 12px; }
+  .holiday br { display: inline; }
 }
 
 /* daily rhythm */
@@ -123,7 +128,7 @@ header p { margin: 6px 0 0; color: var(--muted); overflow-wrap: anywhere; }
 .rhythm li { border: 1px solid var(--teal); border-radius: 8px; padding: 8px 10px; font-size: 14px; }
 .rhythm b { color: var(--teal); }
 .rhythm p { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
-@media (min-width: 760px) {
+@media (min-width: 700px) {
   .rhythm ol { grid-template-columns: repeat(4, 1fr); }
   .rhythm li { position: relative; }
   .rhythm li:not(:last-child)::after { content: "→"; position: absolute; right: -10px; top: 50%; transform: translate(50%, -50%); color: var(--teal); font-weight: 700; }
@@ -143,6 +148,7 @@ footer a { color: var(--navy); }
     </ul>
   </header>
 
+  <div class="scroller" tabindex="0" aria-label="날짜별 작업 흐름 (옆으로 스크롤)">
   <ol class="flow">
     <li class="day">
       <div class="card">
@@ -150,9 +156,9 @@ footer a { color: var(--navy); }
         <div class="task">프로젝트 주제 정하기 · 사용자 조사 설계</div>
         <p class="note">아침 조별 체크인 없음 · 11:30 README 기한 · 오후에 체크인 조 편성 · 17:40 첫 하루 일과 마무리 조별 체크인</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="guides/repo-board-setup-guide.html">저장소 README</a><span class="part">프로젝트 타이틀 · 간략 설명, 11:30까지</span></li>
-          <li><a href="templates/01-project-topic-scope.html">프로젝트 주제 · 범위 정의서</a><span class="file">01-project-topic-scope.md</span></li>
-          <li><a href="templates/02-user-research-questions-notes.html">사용자 조사 문항과 인터뷰 원기록</a><span class="part">1~6절: 조사 방법 · 인터뷰 · 설문 문항</span><span class="file">02-user-research-questions-notes.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/guides/repo-board-setup-guide.html">저장소 README</a><span class="part">프로젝트 타이틀 · 간략 설명, 11:30까지</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/01-project-topic-scope.html">프로젝트 주제 · 범위 정의서</a><span class="file">01-project-topic-scope.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/02-user-research-questions-notes.html">사용자 조사 문항과 인터뷰 원기록</a><span class="part">1~6절: 조사 방법 · 인터뷰 · 설문 문항</span><span class="file">02-user-research-questions-notes.md</span></li>
         </ul></div>
       </div>
     </li>
@@ -162,9 +168,9 @@ footer a { color: var(--navy); }
         <div class="task">사용자 조사 수행 · 분석</div>
         <p class="note">동료 수강생 대상 인터뷰 · 설문 우선, 필요하면 AI 가상 인터뷰로 대체</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="templates/02-user-research-questions-notes.html">사용자 조사 문항과 인터뷰 원기록</a><span class="part">7절 인터뷰 원기록까지</span><span class="file">02-user-research-questions-notes.md</span></li>
-          <li><a href="templates/03-research-affinity-insights.html">사용자 조사 친화도 분석과 인사이트</a><span class="file">03-research-affinity-insights.md</span></li>
-          <li><a href="templates/04-problem-statement.html">문제정의문과 근거</a><span class="file">04-problem-statement.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/02-user-research-questions-notes.html">사용자 조사 문항과 인터뷰 원기록</a><span class="part">7절 인터뷰 원기록까지</span><span class="file">02-user-research-questions-notes.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/03-research-affinity-insights.html">사용자 조사 친화도 분석과 인사이트</a><span class="file">03-research-affinity-insights.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/04-problem-statement.html">문제정의문과 근거</a><span class="file">04-problem-statement.md</span></li>
         </ul></div>
       </div>
     </li>
@@ -174,9 +180,9 @@ footer a { color: var(--navy); }
         <div class="task">고객여정 · 정보 구조(IA) · 요구사항</div>
         <p class="note">세 문서가 서로 같은 이름으로 이어지게 씁니다</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="templates/05-customer-journey-asis-tobe.html">고객여정 개선안 (As-Is → To-Be)</a><span class="file">05-customer-journey-asis-tobe.md</span></li>
-          <li><a href="templates/06-ia-model-language.html">정보 구조(IA) 모델 · 언어 정의서</a><span class="file">06-ia-model-language.md</span></li>
-          <li><a href="templates/07-requirements-moscow.html">요구사항 우선순위표 (MoSCoW)</a><span class="file">07-requirements-moscow.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/05-customer-journey-asis-tobe.html">고객여정 개선안 (As-Is → To-Be)</a><span class="file">05-customer-journey-asis-tobe.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/06-ia-model-language.html">정보 구조(IA) 모델 · 언어 정의서</a><span class="file">06-ia-model-language.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/07-requirements-moscow.html">요구사항 우선순위표 (MoSCoW)</a><span class="file">07-requirements-moscow.md</span></li>
         </ul></div>
       </div>
     </li>
@@ -186,8 +192,8 @@ footer a { color: var(--navy); }
         <div class="task">프로토타입 v1 버전 만들기</div>
         <p class="note">핵심 흐름 하나를 클릭으로 처음부터 끝까지 잇습니다</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="templates/08-user-flow-navigation.html">유저플로우와 길찾기 진입점 (정보 구조 C층)</a><span class="file">08-user-flow-navigation.md</span></li>
-          <li><a href="templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">화면 시안 비교 · v1 버전 공유 링크</span><span class="file">09-prototype-versions.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/08-user-flow-navigation.html">유저플로우와 길찾기 진입점 (정보 구조 C층)</a><span class="file">08-user-flow-navigation.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">화면 시안 비교 · v1 버전 공유 링크</span><span class="file">09-prototype-versions.md</span></li>
         </ul></div>
       </div>
     </li>
@@ -197,13 +203,13 @@ footer a { color: var(--navy); }
         <div class="task">UI 고도화 · 프로토타입 v2 버전 만들기</div>
         <p class="note">하루 일과 마무리에 12/28 재가동 할 일 카드를 남깁니다</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">v2 버전 공유 링크 추가</span><span class="file">09-prototype-versions.md</span></li>
-          <li><a href="templates/10-cross-usability-test-fixes.html">교차 사용성 테스트 기록표와 사용성 개선 이력</a><span class="part">1절 과업 시나리오 초안</span><span class="file">10-cross-usability-test-fixes.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">v2 버전 공유 링크 추가</span><span class="file">09-prototype-versions.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/10-cross-usability-test-fixes.html">교차 사용성 테스트 기록표와 사용성 개선 이력</a><span class="part">1절 과업 시나리오 초안</span><span class="file">10-cross-usability-test-fixes.md</span></li>
         </ul></div>
       </div>
     </li>
     <li class="holiday" aria-label="12월 24일부터 27일까지 연휴, 수업 없음">
-      <div class="card"><strong>12/24–12/27</strong> 연휴 · 수업 없음</div>
+      <div class="card"><strong>12/24<br>~<br>12/27</strong> 연휴<br> · <br>수업<br>없음</div>
     </li>
     <li class="day">
       <div class="card">
@@ -211,8 +217,8 @@ footer a { color: var(--navy); }
         <div class="task">교차 사용성 테스트 · 프로토타입 v3 버전 만들기</div>
         <p class="note">수강생끼리 서로의 프로토타입을 바꿔 써 보며 사용성을 확인합니다</p>
         <div class="subs"><h3>제출물</h3><ul>
-          <li><a href="templates/10-cross-usability-test-fixes.html">교차 사용성 테스트 기록표와 사용성 개선 이력</a><span class="part">사용성 테스트 기록표 · 사용성 개선 이력</span><span class="file">10-cross-usability-test-fixes.md</span></li>
-          <li><a href="templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">v3 버전 공유 링크 추가</span><span class="file">09-prototype-versions.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/10-cross-usability-test-fixes.html">교차 사용성 테스트 기록표와 사용성 개선 이력</a><span class="part">사용성 테스트 기록표 · 사용성 개선 이력</span><span class="file">10-cross-usability-test-fixes.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/09-prototype-versions.html">화면 시안 비교와 프로토타입 버전 기록</a><span class="part">v3 버전 공유 링크 추가</span><span class="file">09-prototype-versions.md</span></li>
         </ul></div>
       </div>
     </li>
@@ -222,19 +228,20 @@ footer a { color: var(--navy); }
         <div class="task">개발 인계용 화면 명세서 작성 · 5분 시연 발표</div>
         <p class="note">하루 일과 마무리 전에 진행한 내용 전체를 최종 제출합니다</p>
         <div class="subs"><h3>제출물 · 최종 제출</h3><ul>
-          <li><a href="templates/11-dev-handoff-screen-spec.html">개발 인계용 화면 명세서</a><span class="file">11-dev-handoff-screen-spec.md</span></li>
-          <li><a href="templates/12-demo-presentation-plan.html">5분 시연 발표 구성안</a><span class="part">발표자료 링크 포함</span><span class="file">12-demo-presentation-plan.md</span></li>
-          <li><a href="guides/checkpoint-demo-guide.html">최종 제출</a><span class="part">저장소 README와 양식 12개 전체, v1 · v2 · v3 버전 공유 링크, 칸반 보드 Complete</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/11-dev-handoff-screen-spec.html">개발 인계용 화면 명세서</a><span class="file">11-dev-handoff-screen-spec.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/templates/12-demo-presentation-plan.html">5분 시연 발표 구성안</a><span class="part">발표자료 링크 포함</span><span class="file">12-demo-presentation-plan.md</span></li>
+          <li><a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/guides/checkpoint-demo-guide.html">최종 제출</a><span class="part">저장소 README와 양식 12개 전체, v1 · v2 · v3 버전 공유 링크, 칸반 보드 Complete</span></li>
         </ul></div>
       </div>
     </li>
   </ol>
+  </div>
 
   <section class="rhythm" aria-labelledby="rhythm-title">
     <h2 id="rhythm-title">하루의 리듬</h2>
     <ol>
       <li><b>09:00</b> 하루 일과 시작 조별 체크인 <br>(팀은 팀 스크럼)</li>
-      <li><b>09:15~17:40</b> 미니 레슨과 작업</li>
+      <li><b>09:30</b> 미니 레슨(15~20분) → 작업</li>
       <li><b>17:40 전</b> 그날의 프로젝트 진행 단계별 제출물 제출</li>
       <li><b>17:40</b> 하루 일과 마무리 조별 체크인 <br>(팀은 팀 스크럼)</li>
     </ol>
@@ -242,7 +249,7 @@ footer a { color: var(--navy); }
   </section>
 
   <footer>
-    <a href="./">자료실 첫 화면</a> · <a href="guides/checkpoint-demo-guide.html">프로젝트 진행 단계별 제출물과 5분 시연 발표 가이드</a> · <a href="guides/kanban-board-guide.html">칸반 보드 기록과 조별 체크인 가이드</a>
+    <a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/">자료실 첫 화면</a> · <a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/guides/checkpoint-demo-guide.html">프로젝트 진행 단계별 제출물과 5분 시연 발표 가이드</a> · <a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/guides/kanban-board-guide.html">칸반 보드 기록과 조별 체크인 가이드</a>
   </footer>
 </div>
 </body>
