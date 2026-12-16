@@ -11,6 +11,7 @@
 | 경로 | 무엇 |
 |---|---|
 | `README.md` | 첫 화면: 하루 일정, 일자별 할 일과 양식, 프로젝트 진행 단계별 제출물, 가이드 목록 |
+| `project-flow.html` | 「DX 프로젝트 7일 작업 흐름」 단독 HTML 페이지. 날짜별 할 일과 단계별 제출물 전체 이름 · 양식 링크. 첫 화면 이미지 `assets/dx-project-flow.png` 아래에서 링크. 일정 · 제출물 · 양식 이름이 바뀌면 이 페이지와 이미지도 함께 고침 |
 | `PROJECT_SUMMARY_LIST.md` | 총괄 공개 페이지 「진행 중인 프로젝트 전체 리스트 및 요약」. 학생 `dx-project` README의 타이틀 · 간략 설명을 모음. `python3 -I _context/build-project-summary.py`로 다시 씀(`--dry`는 미리 보기) |
 | `guides/` | 가이드 5개 (준비 · 칸반 보드와 조별 체크인 · 프로토타입 자가 검토 기준 · 프로젝트 진행 단계별 제출물과 시연 발표 · OpenAI API 사용 요청) |
 | `templates/` | 산출물 양식 12개 (자리표시 형태, 끝에 완료 기준 체크리스트) |
