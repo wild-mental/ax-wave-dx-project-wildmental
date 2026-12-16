@@ -35,13 +35,13 @@
 
 | 일자 | 할일 | 오늘의 완료 기준 | 프로젝트 진행 단계별 제출물 | 양식 · 가이드 |
 |---|---|---|---|---|
-| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 프로젝트 주제와 서비스 한 줄이 정해지고, 사용자 조사 인터뷰 · 설문 문항이 준비됨. 11:30까지 저장소 README에 프로젝트 타이틀과 간략 설명을 올림. 저장소와 보드에 `wild-mental` 초대. 강사가 체크인 조를 편성해 알려 주면 조원끼리 서로의 보드에 Write로 초대하고, 17:40에 첫 하루 일과 마무리 조별 체크인을 함 | 저장소 README(11:30), `01`, `02`(문항까지) | [프로젝트 계획서](templates/01-project-plan.md) · [사용자 조사 설계](templates/02-research-plan.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
-| 12/18 (금) | 사용자 조사 수행 · 분석 | 동료 수강생 대상 사용자 조사 인터뷰 · 설문(필요하면 AI 가상 인터뷰로 대체)을 마치고, 친화도 분석으로 인사이트를 묶어 문제정의문을 확정함 | `02`(인터뷰 원기록까지), `03`, `04` | [사용자 조사 결과 요약](templates/03-research-summary.md) · [문제정의문](templates/04-problem-statement.md) |
-| 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | 고객여정 개선안, 도메인 모델(개념 스키마)과 용어집, MoSCoW 요구사항표가 서로 같은 이름으로 이어짐 | `05`, `06`, `07` | [고객여정 개선안](templates/05-journey-map.md) · [도메인 모델과 용어집](templates/06-domain-model.md) · [요구사항표](templates/07-requirements.md) |
-| 12/22 (화) | 프로토타입 v1 버전 만들기 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐 | `08`(v1 버전 공유 링크) | [유저플로우](templates/08-user-flow.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
-| 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 만들기 | 색 · 글자 · UI 컴포넌트 규칙이 적용되고, 데이터 상태별 안내 화면(데이터가 없을 때 · 오류가 났을 때 · 처리가 끝났을 때)이 보강됨. 칸반 보드에 **12/28 재가동 할 일 카드**를 남김 | `08`(v2 버전 공유 링크), `09`(과업 시나리오 초안) | [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) · [칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)의 「연휴 전 하루 일과 마무리」 |
-| 12/28 (월) | 교차 사용성 테스트 · 프로토타입 v3 버전 만들기 | 수강생끼리 서로의 프로토타입을 바꿔 써 보며 사용성을 확인하고, 1·2순위 이슈를 고친 v3 버전과 사용성 개선 이력이 남음 | `09`(기록표 · 사용성 개선 이력), `08`(v3 버전 공유 링크) | [교차 사용성 테스트 기록표](templates/09-usability-test.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
-| 12/29 (화) | 전달 문서 작성 · 5분 시연 발표 | 전달 문서를 완성하고, 5분 시연 발표를 마침 | `10`, `11`, 발표자료 링크 + **최종 제출**(진행한 내용 전체) | [전달 문서](templates/10-handoff.md) · [5분 시연 발표 구성](templates/11-demo-presentation.md) |
+| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 프로젝트 주제와 서비스 한 줄이 정해지고, 사용자 조사 인터뷰 · 설문 문항이 준비됨. 11:30까지 저장소 README에 프로젝트 타이틀과 간략 설명을 올림. 저장소와 보드에 `wild-mental` 초대. 강사가 체크인 조를 편성해 알려 주면 조원끼리 서로의 보드에 Write로 초대하고, 17:40에 첫 하루 일과 마무리 조별 체크인을 함 | 저장소 README(11:30), `01`, `02`(문항까지) | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) · [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
+| 12/18 (금) | 사용자 조사 수행 · 분석 | 동료 수강생 대상 사용자 조사 인터뷰 · 설문(필요하면 AI 가상 인터뷰로 대체)을 마치고, 친화도 분석으로 인사이트를 묶어 문제정의문을 확정함 | `02`(인터뷰 원기록까지), `03`, `04` | [사용자 조사 친화도 분석과 인사이트](templates/03-research-affinity-insights.md) · [문제정의문과 근거](templates/04-problem-statement.md) |
+| 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | 고객여정 개선안, 도메인 모델(개념 스키마)과 용어 대조표, MoSCoW 요구사항 우선순위표가 서로 같은 이름으로 이어짐 | `05`, `06`, `07` | [고객여정 개선안 (As-Is → To-Be)](templates/05-customer-journey-asis-tobe.md) · [정보 구조(IA) 모델 · 언어 정의서](templates/06-ia-model-language.md) · [요구사항 우선순위표](templates/07-requirements-moscow.md) |
+| 12/22 (화) | 프로토타입 v1 버전 만들기 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐 | `08`, `09`(화면 시안 비교 · v1 버전 공유 링크) | [유저플로우와 길찾기 진입점 (정보 구조 C층)](templates/08-user-flow-navigation.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
+| 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 만들기 | 색 · 글자 · UI 컴포넌트 규칙이 적용되고, 데이터 상태별 안내 화면(데이터가 없을 때 · 오류가 났을 때 · 처리가 끝났을 때)이 보강됨. 칸반 보드에 **12/28 재가동 할 일 카드**를 남김 | `09`(v2 버전 공유 링크), `10`(과업 시나리오 초안) | [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) · [칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)의 「연휴 전 하루 일과 마무리」 |
+| 12/28 (월) | 교차 사용성 테스트 · 프로토타입 v3 버전 만들기 | 수강생끼리 서로의 프로토타입을 바꿔 써 보며 사용성을 확인하고, 1·2순위 이슈를 고친 v3 버전과 사용성 개선 이력이 남음 | `10`(기록표 · 사용성 개선 이력), `09`(v3 버전 공유 링크) | [교차 사용성 테스트 기록표와 사용성 개선 이력](templates/10-cross-usability-test-fixes.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
+| 12/29 (화) | 개발 인계용 화면 명세서 작성 · 5분 시연 발표 | 개발 인계용 화면 명세서를 완성하고, 5분 시연 발표를 마침 | `11`, `12`, 발표자료 링크 + **최종 제출**(진행한 내용 전체) | [개발 인계용 화면 명세서](templates/11-dev-handoff-screen-spec.md) · [5분 시연 발표 구성안](templates/12-demo-presentation-plan.md) |
 
 12/24(목)부터 12/27(일)까지 4일은 수업이 없습니다. 12/23 (수) 하루 일과 마무리 조별 체크인에서 12/28 (월) 아침 첫 할 일과 연휴 중 과제(선택)를 칸반 할 일 카드로 남겨 두고, 12/28 (월) 하루 일과 시작 조별 체크인에서 그 카드부터 이어 갑니다.
 
@@ -55,17 +55,18 @@
 
 | 파일 | 양식 | 쓰는 날 |
 |---|---|---|
-| `01-project-plan.md` | [프로젝트 계획서](templates/01-project-plan.md) | 12/17 (목) |
-| `02-research-plan.md` | [사용자 조사 설계 (인터뷰 · 설문 문항)](templates/02-research-plan.md) | 12/17~12/18 |
-| `03-research-summary.md` | [사용자 조사 결과 요약 (친화도 분석)](templates/03-research-summary.md) | 12/18 (금) |
-| `04-problem-statement.md` | [문제정의문](templates/04-problem-statement.md) | 12/18 (금) |
-| `05-journey-map.md` | [고객여정 개선안](templates/05-journey-map.md) | 12/21 (월) |
-| `06-domain-model.md` | [도메인 모델과 용어집](templates/06-domain-model.md) | 12/21 (월) |
-| `07-requirements.md` | [요구사항표 (MoSCoW)](templates/07-requirements.md) | 12/21 (월) |
-| `08-user-flow.md` | [유저플로우와 길찾기 진입점](templates/08-user-flow.md) | 12/22 (화) |
-| `09-usability-test.md` | [교차 사용성 테스트 기록표와 사용성 개선 이력](templates/09-usability-test.md) | 12/23~12/28 |
-| `10-handoff.md` | [전달 문서](templates/10-handoff.md) | 12/29 (화) |
-| `11-demo-presentation.md` | [5분 시연 발표 구성](templates/11-demo-presentation.md) | 12/29 (화) |
+| `01-project-topic-scope.md` | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) | 12/17 (목) |
+| `02-user-research-questions-notes.md` | [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) | 12/17~12/18 |
+| `03-research-affinity-insights.md` | [사용자 조사 친화도 분석과 인사이트](templates/03-research-affinity-insights.md) | 12/18 (금) |
+| `04-problem-statement.md` | [문제정의문과 근거](templates/04-problem-statement.md) | 12/18 (금) |
+| `05-customer-journey-asis-tobe.md` | [고객여정 개선안 (As-Is → To-Be)](templates/05-customer-journey-asis-tobe.md) | 12/21 (월) |
+| `06-ia-model-language.md` | [정보 구조(IA) 모델 · 언어 정의서](templates/06-ia-model-language.md) | 12/21 (월) |
+| `07-requirements-moscow.md` | [요구사항 우선순위표 (MoSCoW)](templates/07-requirements-moscow.md) | 12/21 (월) |
+| `08-user-flow-navigation.md` | [유저플로우와 길찾기 진입점 (정보 구조 C층)](templates/08-user-flow-navigation.md) | 12/22 (화) |
+| `09-prototype-versions.md` | [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) | 12/22~12/28 |
+| `10-cross-usability-test-fixes.md` | [교차 사용성 테스트 기록표와 사용성 개선 이력](templates/10-cross-usability-test-fixes.md) | 12/23~12/28 |
+| `11-dev-handoff-screen-spec.md` | [개발 인계용 화면 명세서](templates/11-dev-handoff-screen-spec.md) | 12/29 (화) |
+| `12-demo-presentation-plan.md` | [5분 시연 발표 구성안](templates/12-demo-presentation-plan.md) | 12/29 (화) |
 
 프로토타입 v1 · v2 · v3 버전은 양식이 아니라 「[프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md)」으로 확인합니다.
 

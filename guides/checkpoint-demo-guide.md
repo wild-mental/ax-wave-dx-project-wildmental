@@ -6,13 +6,13 @@
 
 | 일자 | 진행 단계 | 그날의 제출물 |
 |---|---|---|
-| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 저장소 README(프로젝트 타이틀 · 간략 설명, 11:30까지), `01-project-plan.md`, `02-research-plan.md`(1~6절: 조사 방법 · 인터뷰 문항 · 설문 문항) |
-| 12/18 (금) | 사용자 조사 수행 · 분석 | `02-research-plan.md`(7절 인터뷰 원기록까지), `03-research-summary.md`, `04-problem-statement.md` |
-| 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | `05-journey-map.md`, `06-domain-model.md`, `07-requirements.md` |
-| 12/22 (화) | 프로토타입 v1 버전 | `08-user-flow.md`(v1 버전 프로토타입 공유 링크 포함) |
-| 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 | `08-user-flow.md`(v2 버전 프로토타입 공유 링크 추가), `09-usability-test.md`(1절 과업 시나리오 초안) |
-| 12/28 (월) | 교차 사용성 테스트 · 프로토타입 v3 버전 | `09-usability-test.md`(사용성 테스트 기록표 · 사용성 개선 이력), `08-user-flow.md`(v3 버전 프로토타입 공유 링크 추가), 사용성 개선으로 함께 고친 `06-domain-model.md` · `08-user-flow.md` |
-| 12/29 (화) | 전달 문서 작성 · 5분 시연 발표 · **최종 제출** | `10-handoff.md`, `11-demo-presentation.md`, 발표자료 링크, 그리고 아래 「최종 제출」의 전체 목록 |
+| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 저장소 README(프로젝트 타이틀 · 간략 설명, 11:30까지), `01-project-topic-scope.md`, `02-user-research-questions-notes.md`(1~6절: 조사 방법 · 인터뷰 문항 · 설문 문항) |
+| 12/18 (금) | 사용자 조사 수행 · 분석 | `02-user-research-questions-notes.md`(7절 인터뷰 원기록까지), `03-research-affinity-insights.md`, `04-problem-statement.md` |
+| 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | `05-customer-journey-asis-tobe.md`, `06-ia-model-language.md`, `07-requirements-moscow.md` |
+| 12/22 (화) | 프로토타입 v1 버전 | `08-user-flow-navigation.md`, `09-prototype-versions.md`(화면 시안 비교 · v1 버전 프로토타입 공유 링크) |
+| 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 | `09-prototype-versions.md`(v2 버전 프로토타입 공유 링크 추가), `10-cross-usability-test-fixes.md`(1절 과업 시나리오 초안) |
+| 12/28 (월) | 교차 사용성 테스트 · 프로토타입 v3 버전 | `10-cross-usability-test-fixes.md`(사용성 테스트 기록표 · 사용성 개선 이력), `09-prototype-versions.md`(v3 버전 프로토타입 공유 링크 추가), 사용성 개선으로 함께 고친 `06-ia-model-language.md` · `08-user-flow-navigation.md` |
+| 12/29 (화) | 개발 인계용 화면 명세서 작성 · 5분 시연 발표 · **최종 제출** | `11-dev-handoff-screen-spec.md`, `12-demo-presentation-plan.md`, 발표자료 링크, 그리고 아래 「최종 제출」의 전체 목록 |
 
 - **내는 때:** 그날 17:40 하루 일과 마무리 조별 체크인 전까지 냅니다. 12/17 (목)의 저장소 README만 11:30까지 올립니다.
 - **앞 단계 파일을 고쳤다면:** 고친 파일도 그날 제출물에 함께 넣고, 무엇을 고쳤는지 한 줄 적습니다.
@@ -33,18 +33,18 @@
 6. 미리보기를 확인하고 보내기를 승인합니다.
 7. 칸반 보드에서 그날의 단계별 제출물 할 일 카드를 **Done** 열로 옮깁니다.
 
-제출과 별도로, 작업 방향에 강사 피드백이 필요하면 Claude Code의 `/review-wild`로 초안 검토를 요청합니다. 강사에게 묻는 질문은 "괜찮은가요?"보다 "용어집의 '접수'와 '등록'을 하나로 합쳐도 될까요?"처럼 예 · 아니오와 이유로 답할 수 있게 씁니다.
+제출과 별도로, 작업 방향에 강사 피드백이 필요하면 Claude Code의 `/review-wild`로 초안 검토를 요청합니다. 강사에게 묻는 질문은 "괜찮은가요?"보다 "용어 대조표의 '접수'와 '등록'을 하나로 합쳐도 될까요?"처럼 예 · 아니오와 이유로 답할 수 있게 씁니다.
 
 ### 최종 제출 · 12/29 (화)
 
 12/29 (화) 하루 일과 마무리 전에, 7일 동안 진행한 내용 전체를 한 번에 냅니다. 아래 목록이 모두 저장소에 최신 상태로 올라와 있는지 확인한 뒤, `/submit-wild`의 과제명을 `프로젝트 진행 단계별 제출물 · 최종 제출`로 하고 저장소 주소(`https://github.com/내아이디/dx-project`)와 아래 링크를 모두 넣습니다.
 
 - [ ] 저장소 README (프로젝트 타이틀 · 간략 설명이 최종 프로젝트 주제와 같음)
-- [ ] `01-project-plan.md` ~ `11-demo-presentation.md` 11개 파일이 모두 있고, 자리표시 `[여기에 …]`가 남아 있지 않음
+- [ ] `01-project-topic-scope.md` ~ `12-demo-presentation-plan.md` 12개 파일이 모두 있고, 자리표시 `[여기에 …]`가 남아 있지 않음
 - [ ] 각 양식 끝의 완료 기준 체크리스트가 모두 채워짐
-- [ ] 프로토타입 v1 · v2 · v3 버전의 공유 링크가 `08-user-flow.md`에 모두 있고, v3 버전 링크가 로그인하지 않은 창에서 열림
+- [ ] 프로토타입 v1 · v2 · v3 버전의 공유 링크가 `09-prototype-versions.md`에 모두 있고, v3 버전 링크가 로그인하지 않은 창에서 열림
 - [ ] 코드로 만든 프로토타입이라면 v3 버전 파일이 저장소에 올라와 있음
-- [ ] 발표자료 링크가 `11-demo-presentation.md`에 있음
+- [ ] 발표자료 링크가 `12-demo-presentation-plan.md`에 있음
 - [ ] 칸반 보드의 할 일 카드가 모두 Done 열에 있고, 마지막 조별 체크인 기록의 프로젝트 진행 상태가 **Complete**임
 
 ## 5분 시연 발표 · 12/29 (화)
@@ -53,9 +53,9 @@
 
 ### 준비
 
-- 발표 구성은 [5분 시연 발표 구성](../templates/11-demo-presentation.md) 양식으로 짭니다.
+- 발표 구성은 [5분 시연 발표 구성안](../templates/12-demo-presentation-plan.md) 양식으로 짭니다.
 - 발표자료는 슬라이드 몇 장과 발표 중 프로토타입 시연으로 만듭니다. 발표 시간의 절반 이상은 프로토타입 시연에 씁니다.
-- 시연 클릭 순서는 미리 한 번 끝까지 눌러 봅니다. 프로토타입 공유 링크와 발표자료 링크는 `11-demo-presentation.md`에 적어 둡니다.
+- 시연 클릭 순서는 미리 한 번 끝까지 눌러 봅니다. 프로토타입 공유 링크와 발표자료 링크는 `12-demo-presentation-plan.md`에 적어 둡니다.
 - 팀은 발표자를 한 사람으로 정해도 되고 나눠도 됩니다. 시간은 개인과 같은 5분입니다.
 
 ### 5분 시간 배분

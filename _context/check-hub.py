@@ -3,7 +3,7 @@ import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = [p for p in ROOT.rglob('*.md') if '_context' not in p.parts and p.name != 'CLAUDE.md']
-BANNED = [r'\b4-[1-8]\b', '칸반 차트', '칸반차트', '학[습]자', r'\bT[0-9]+\b', '강사 가이드', 'GRIP', '짝 체크인', '일차', '데일리 체크인', '아침 체크인', '마감 체크인', '점검 지점', '상태 화면', '빈 상태', '시연 경로', '현황 점검', '강사 중간 검토']
+BANNED = [r'\b4-[1-8]\b', '칸반 차트', '칸반차트', '학[습]자', r'\bT[0-9]+\b', '강사 가이드', 'GRIP', '짝 체크인', '일차', '데일리 체크인', '아침 체크인', '마감 체크인', '점검 지점', '상태 화면', '빈 상태', '시연 경로', '현황 점검', '강사 중간 검토', '전달 문서', '용어집', '01-project-plan', '02-research-plan', '03-research-summary', '05-journey-map', '06-domain-model', '07-requirements.md', '08-user-flow.md', '09-usability-test', '10-handoff', '11-demo-presentation']
 fail = 0
 for p in PAGES:
     text = p.read_text(encoding='utf-8')
