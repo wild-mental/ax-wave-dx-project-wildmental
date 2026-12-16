@@ -85,7 +85,7 @@ def main():
             '| 프로젝트 타이틀 | 간략 설명 | 진행 형태 | 지향하는 도메인·직무 | 열람 요청 (GitHub 아이디) |',
             '|---|---|---|---|---|', *rows])
     else:
-        table = '아직 올라온 프로젝트가 없습니다. 1일차(12/17) 11:30 이후에 목록이 올라옵니다.'
+        table = '아직 올라온 프로젝트가 없습니다. 12/17 (목) 11:30 이후에 목록이 올라옵니다.'
 
     text = OUT.read_text(encoding='utf-8')
     new = re.sub(re.escape(MARK_START) + r'.*?' + re.escape(MARK_END),
