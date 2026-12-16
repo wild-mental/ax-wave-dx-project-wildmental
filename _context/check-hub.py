@@ -16,8 +16,6 @@ for p in PAGES:
     for pat in BANNED:
         for m in re.finditer(pat, text):
             line = text.count('\n', 0, m.start()) + 1
-            if pat in ('짝 체크인', '일차') and text.splitlines()[line - 1].startswith('| 20'):
-                continue  # 고침 이력 행은 예전 이름을 그대로 둠
             print(f'NG 금지어 {p.relative_to(ROOT)}:{line} {m.group(0)}'); fail += 1
 print(f'점검한 파일 {len(PAGES)}개')
 print('결과: 통과' if fail == 0 else f'결과: 실패 {fail}건')
