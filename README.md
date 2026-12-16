@@ -4,7 +4,7 @@
 
 <!-- project-flow-embed -->
 
-**7일 작업 흐름:** [작업 흐름 페이지 열기](https://wild-mental.github.io/ax-wave-dx-project-wildmental/project-flow.html) · <a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/project-flow.html" download="dx-project-flow.html">작업 흐름 페이지 파일 내려받기 (dx-project-flow.html)</a>
+**7일 작업 흐름:** [작업 흐름 페이지 열기](https://wild-mental.github.io/ax-wave-dx-project-wildmental/project-flow.html)
 
 - **개인 프로젝트가 기본입니다.** 지향 도메인(일하고 싶은 산업·분야)과 직무 방향이 잘 맞는 사람끼리는, 12/17 (목)에 각자 프로젝트 주제를 정한 뒤 강사가 팀 통합을 제안합니다.
 - **팀은 "개발자, 디자이너, 기획자, PM, 리서처" 등의 전통적인 직무명칭으로 역할을 나누지 않습니다.** 개인과 팀의 산출물은 같고, 팀은 모든 단계의 작업을 함께 합니다. 개인별 역량이 더 뛰어난 부분들을 활용해서 세부 태스크를 나누어 수행하는 것은 좋습니다.
