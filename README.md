@@ -2,20 +2,9 @@
 
 2026년 12월 17일부터 29일까지 7일 동안 진행하는 DX 프로젝트의 온라인 자료실입니다. 이 첫 화면에서 **날마다 할 일, 쓰는 양식, 프로젝트 진행 단계별 제출물**을 찾습니다.
 
-<iframe id="project-flow-frame" src="project-flow.html" title="DX 프로젝트 7일 작업 흐름" loading="lazy" style="width:100%;height:900px;border:1px solid #d9dee6;border-radius:12px;"></iframe>
+<!-- project-flow-embed -->
 
-<script>
-(function () {
-  var f = document.getElementById('project-flow-frame');
-  function fit() {
-    try { f.style.height = f.contentWindow.document.documentElement.scrollHeight + 2 + 'px'; } catch (e) {}
-  }
-  f.addEventListener('load', fit);
-  window.addEventListener('resize', function () { setTimeout(fit, 150); });
-})();
-</script>
-
-위 작업 흐름 페이지는 <a href="project-flow.html" download="dx-project-flow.html">작업 흐름 페이지 파일 내려받기 (dx-project-flow.html)</a>로 내 컴퓨터에 저장할 수 있습니다. 저장한 파일에서도 제출물 이름을 누르면 자료실의 양식이 열립니다.
+**7일 작업 흐름:** [작업 흐름 페이지 열기](https://wild-mental.github.io/ax-wave-dx-project-wildmental/project-flow.html) · <a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/project-flow.html" download="dx-project-flow.html">작업 흐름 페이지 파일 내려받기 (dx-project-flow.html)</a>
 
 - **개인 프로젝트가 기본입니다.** 지향 도메인(일하고 싶은 산업·분야)과 직무 방향이 잘 맞는 사람끼리는, 12/17 (목)에 각자 프로젝트 주제를 정한 뒤 강사가 팀 통합을 제안합니다.
 - **팀은 "개발자, 디자이너, 기획자, PM, 리서처" 등의 전통적인 직무명칭으로 역할을 나누지 않습니다.** 개인과 팀의 산출물은 같고, 팀은 모든 단계의 작업을 함께 합니다. 개인별 역량이 더 뛰어난 부분들을 활용해서 세부 태스크를 나누어 수행하는 것은 좋습니다.

@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{%- comment -%}
+README.md의 <!-- project-flow-embed --> 자리에 작업 흐름 페이지 임베딩을 넣습니다.
+GitHub 저장소 화면에서는 이 주석이 보이지 않아 README가 깔끔하게 보이고, 자료실 사이트에서만 임베딩이 나옵니다.
+{%- endcomment -%}
+{% capture embed %}{% include project-flow-embed.html %}{% endcapture %}
+{{ content | replace_first: "<!-- project-flow-embed -->", embed }}
