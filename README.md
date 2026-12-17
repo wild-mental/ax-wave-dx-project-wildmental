@@ -16,13 +16,14 @@
 ## 처음 오셨다면
 
 1. 이 자료실 주소 `https://wild-mental.github.io/ax-wave-dx-project-wildmental/`를 즐겨찾기에 넣습니다.
-2. 12/17 (목) 오전에 「[작업 저장소와 칸반 보드 준비 가이드](guides/repo-board-setup-guide.md)」를 따라 다음을 준비합니다.
+2. 12/17 (목) 오전, 프로젝트 주제를 정하기 전에 「[프로젝트 주제 선정을 위한 핵심 기준 잡기](guides/project-topic-criteria-guide.md)」를 봅니다. 주제를 고르는 기준 두 가지와 트렌드 키워드를 찾을 리포트(WEF Future of Jobs Report 2027 원문 · 요약 자료 포함)가 있습니다.
+3. 12/17 (목) 오전에 「[작업 저장소와 칸반 보드 준비 가이드](guides/repo-board-setup-guide.md)」를 따라 다음을 준비합니다.
    - 비공개(Private) 저장소 `dx-project`를 만들고, README에 프로젝트 타이틀과 간략 설명을 씁니다. 타이틀과 간략 설명은 「[진행 중인 프로젝트 전체 리스트 및 요약](PROJECT_SUMMARY_LIST.md)」에 실립니다.
    - 같은 이름의 칸반 보드를 만듭니다.
    - 저장소와 보드 모두에 강사 GitHub 아이디 `wild-mental`을 초대합니다. 보드 초대는 모두 **Write** 권한으로 합니다.
    - 12/17 (목) 오후에 강사가 체크인 조를 편성해 알려 주면, 체크인 조원(팀이면 팀원)도 보드에 Write로 초대합니다. 조별 체크인 기록은 조원이 내 보드에 씁니다.
-3. [칸반 보드 기록 예시](https://github.com/users/wild-mental/projects/27)를 열어 기록이 어떤 모양인지 봅니다. 12/18 (금) 오후의 보드 모습입니다.
-4. 날마다 하루 일과를 시작할 때와 마무리할 때 「[칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)」대로 기록합니다.
+4. [칸반 보드 기록 예시](https://github.com/users/wild-mental/projects/27)를 열어 기록이 어떤 모양인지 봅니다. 12/18 (금) 오후의 보드 모습입니다.
+5. 날마다 하루 일과를 시작할 때와 마무리할 때 「[칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)」대로 기록합니다.
 
 ## 하루 일정
 
@@ -39,7 +40,7 @@
 
 | 일자 | 할일 | 오늘의 완료 기준 | 프로젝트 진행 단계별 제출물 | 양식 · 가이드 |
 |---|---|---|---|---|
-| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 프로젝트 주제와 서비스 한 줄이 정해지고, 사용자 조사 인터뷰 · 설문 문항이 준비됨. 11:30까지 저장소 README에 프로젝트 타이틀과 간략 설명을 올림. 저장소와 보드에 `wild-mental` 초대. 강사가 체크인 조를 편성해 알려 주면 조원끼리 서로의 보드에 Write로 초대하고, 17:40에 첫 하루 일과 마무리 조별 체크인을 함 | 저장소 README(11:30), `01`, `02`(문항까지) | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) · [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
+| 12/17 (목) | 프로젝트 주제 정하기 · 사용자 조사 설계 | 프로젝트 주제와 서비스 한 줄이 정해지고, 사용자 조사 인터뷰 · 설문 문항이 준비됨. 11:30까지 저장소 README에 프로젝트 타이틀과 간략 설명을 올림. 저장소와 보드에 `wild-mental` 초대. 강사가 체크인 조를 편성해 알려 주면 조원끼리 서로의 보드에 Write로 초대하고, 17:40에 첫 하루 일과 마무리 조별 체크인을 함 | 저장소 README(11:30), `01`, `02`(문항까지) | [프로젝트 주제 · 범위 정의서](templates/01-project-topic-scope.md) · [사용자 조사 문항과 인터뷰 원기록](templates/02-user-research-questions-notes.md) · [프로젝트 주제 선정 기준](guides/project-topic-criteria-guide.md) · [준비 가이드](guides/repo-board-setup-guide.md) |
 | 12/18 (금) | 사용자 조사 수행 · 분석 | 동료 수강생 대상 사용자 조사 인터뷰 · 설문(필요하면 AI 가상 인터뷰로 대체)을 마치고, 조사 사실을 비슷한 것끼리 묶는 사실 묶기 분석으로 인사이트를 찾고 문제정의문을 확정함 | `02`(인터뷰 원기록까지), `03`, `04` | [사용자 조사 사실 묶기와 인사이트](templates/03-research-fact-grouping-insights.md) · [문제정의문과 근거](templates/04-problem-statement.md) |
 | 12/21 (월) | 고객여정 · 정보 구조(IA) · 요구사항 | 고객여정 개선안, 도메인 모델(개념 스키마)과 용어 대조표, MoSCoW 요구사항 우선순위표가 서로 같은 이름으로 이어짐 | `05`, `06`, `07` | [고객여정 개선안 (As-Is → To-Be)](templates/05-customer-journey-asis-tobe.md) · [정보 구조(IA) 모델 · 언어 정의서](templates/06-ia-model-language.md) · [요구사항 우선순위표](templates/07-requirements-moscow.md) |
 | 12/22 (화) | 프로토타입 v1 버전 만들기 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐 | `08`, `09`(화면 시안 비교 · v1 버전 공유 링크) | [유저플로우와 길찾기 진입점 (정보 구조 C층)](templates/08-user-flow-navigation.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
@@ -78,6 +79,7 @@
 
 | 가이드 | 언제 |
 |---|---|
+| [프로젝트 주제 선정을 위한 핵심 기준 잡기](guides/project-topic-criteria-guide.md) | 12/17 (목) 오전, 프로젝트 주제를 정하기 전 |
 | [작업 저장소와 칸반 보드 준비 가이드](guides/repo-board-setup-guide.md) | 12/17 (목) 오전 |
 | [진행 중인 프로젝트 전체 리스트 및 요약](PROJECT_SUMMARY_LIST.md) | 12/17 (목) 11:30 이후 언제나 (다른 프로젝트 찾기) |
 | [칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md) | 날마다 하루 일과 시작 · 마무리 |
