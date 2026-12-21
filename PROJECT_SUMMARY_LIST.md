@@ -52,10 +52,10 @@ DX 프로젝트에서 진행 중인 프로젝트를 한곳에 모은 공개 페�
 | 체크인 조2 | 양원모 | 톡모임장 — 생일, 연말 모임, 정기 모임 등 단톡방에서 모임 약속부터 정산까지 책임지는 AI 서비스 | [0ne-more/dx-project-s2-demo](https://github.com/0ne-more/dx-project-s2-demo) |
 | | 윤새롬 | 유기농 한눈에 — 건강한 식재료 모아보기와 일반 식품 가격 비교 | [yunrom/dx-project](https://github.com/yunrom/dx-project) |
 | | 임지수 | 성인 자녀의 부모님 디지털 리터러시 보조에서 생기는 한계점 보완 | [arvo-stack/dx-project](https://github.com/arvo-stack/dx-project) |
-| 체크인 조3 | 정지원 | 통합 재고 시스템 (소매점 물류관리) | 아직 없음 |
+| 체크인 조3 | 정지원 | 통합 재고 시스템 [한정상품 재고 추적 시스템] | 아직 없음 |
 | | 조윤하 | Career Map — 직무 역량 개발 로드맵 및 학습 콘텐츠 추천 서비스 | [stack1023/dx-project](https://github.com/stack1023/dx-project) |
 | | 허지원 | 교육 분야 솔루션 | 아직 없음 |
-| 체크인 조4 | 김정인 | 소냐(Sonia) — 저장만 해 둔 링크를 실행으로 바꾸고, 해낸 만큼 내 자아가 자라는 주간 집중 도우미 | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
+| 체크인 조4 | 김정인 | 소냐(Sonia) — 저장만 해 둔 링크를 실행으로 바꾸고, 해낸 만큼 내 자아가 자라는 주간 집중 도우미 (12/21 면담: "개인화 멀티페르소나형 에이전트"로 구체화 중) | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
 | | 이서윤 | 걸프 K-뷰티 메시지 진단: 현지 여성 소비자와 어긋나는 지점 찾기 | [sl212323/dx-project](https://github.com/sl212323/dx-project) |
 | | 김대현 | LabMate AI – 연구 및 업무를 지원하는 개인 맞춤형 AI 비서 | [BBanggum/dx-project](https://github.com/BBanggum/dx-project) |
 | | 정종원 | 미정 | 아직 없음 |
