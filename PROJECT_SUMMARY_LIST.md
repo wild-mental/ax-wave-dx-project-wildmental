@@ -58,7 +58,7 @@ DX 프로젝트에서 진행 중인 프로젝트를 한곳에 모은 공개 페�
 | 체크인 조4 | 김정인 | 소냐(Sonia) — 저장만 해 둔 링크를 실행으로 바꾸고, 해낸 만큼 내 자아가 자라는 주간 집중 도우미 (12/21 면담: "개인화 멀티페르소나형 에이전트"로 구체화 중) | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
 | | 이서윤 | 걸프 K-뷰티 메시지 진단: 현지 여성 소비자와 어긋나는 지점 찾기 | [sl212323/dx-project](https://github.com/sl212323/dx-project) |
 | | 김대현 | LabMate AI – 연구 및 업무를 지원하는 개인 맞춤형 AI 비서 | [BBanggum/dx-project](https://github.com/BBanggum/dx-project) |
-| | 정종원 | 매장 방문 영업관리: 외식 매장과 정한 약속을 다음 방문까지 챙기는 서비스 | [ahnbo2121/dx-project](https://github.com/ahnbo2121/dx-project) |
+| | 정종원 | 매장 방문 영업관리: 외식 매장과 정한 약속을 다음 방문까지 챙기는 서비스 (12/22 면담: "CJ 프랜차이즈 브랜드 매장관리 솔루션"으로 구체화 중) | [ahnbo2121/dx-project](https://github.com/ahnbo2121/dx-project) |
 | | 신연호 | 미정 | 아직 없음 |
 
 프로젝트 주제는 저장소 README에 타이틀이 있으면 그 타이틀을, 아직 없으면 면담에서 정한 주제를 적었습니다. 저장소는 모두 비공개라서, 그 저장소에 초대받은 사람만 열 수 있습니다. 저장소가 "아직 없음"이면 「[작업 저장소와 칸반 보드 준비 가이드](guides/repo-board-setup-guide.md)」대로 만들고 `wild-mental`을 초대합니다.
