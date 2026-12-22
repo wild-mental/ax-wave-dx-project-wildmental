@@ -54,7 +54,7 @@ DX 프로젝트에서 진행 중인 프로젝트를 한곳에 모은 공개 페�
 | | 임지수 | 성인 자녀의 부모님 디지털 리터러시 보조에서 생기는 한계점 보완 | [arvo-stack/dx-project](https://github.com/arvo-stack/dx-project) |
 | 체크인 조3 | 정지원 | 통합 재고 시스템 [한정상품 재고 추적 시스템] | 아직 없음 |
 | | 조윤하 | Career Map — 직무 역량 개발 로드맵 및 학습 콘텐츠 추천 서비스 | [stack1023/dx-project](https://github.com/stack1023/dx-project) |
-| | 허지원 | 메뉴 레시피 개발 교육 콘텐츠 제작 | 아직 없음 |
+| | 허지원 | 메뉴 레시피 개발 교육 콘텐츠 제작 | [JiwonHeo01/dx_project](https://github.com/JiwonHeo01/dx_project) |
 | 체크인 조4 | 김정인 | 소냐(Sonia) — 저장만 해 둔 링크를 실행으로 바꾸고, 해낸 만큼 내 자아가 자라는 주간 집중 도우미 (12/21 면담: "개인화 멀티페르소나형 에이전트"로 구체화 중) | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
 | | 이서윤 | 걸프 K-뷰티 메시지 진단: 현지 여성 소비자와 어긋나는 지점 찾기 | [sl212323/dx-project](https://github.com/sl212323/dx-project) |
 | | 김대현 | LabMate AI – 연구 및 업무를 지원하는 개인 맞춤형 AI 비서 | [BBanggum/dx-project](https://github.com/BBanggum/dx-project) |
