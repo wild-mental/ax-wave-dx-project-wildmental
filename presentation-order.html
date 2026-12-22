@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12/29 (화) 5분 시연 발표 순서 사다리타기</title>
+<meta name="description" content="12/29 (화) 5분 시연 발표 순서를 정하는 사다리타기">
+<style>
+:root {
+  --bg: #f7f8fa; --surface: #ffffff; --ink: #1b2430; --muted: #5b6676; --line: #d9dee6;
+  --navy: #1f3a5f; --teal: #1f8a7d; --teal-soft: #e6f4f1; --amber: #c77d12; --amber-soft: #fdf3e3;
+  --rail: #9aa3af;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #11161d; --surface: #19202a; --ink: #e6eaf0; --muted: #a3adbb; --line: #2d3746;
+    --navy: #8fb3e0; --teal: #4fc1b1; --teal-soft: #17302d; --amber: #f0b153; --amber-soft: #33270f;
+    --rail: #56606e;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-size: 15px; line-height: 1.55; word-break: keep-all;
+}
+a { color: inherit; }
+.wrap { max-width: 1480px; margin: 0 auto; padding: 28px 16px 48px; }
+h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); color: var(--navy); letter-spacing: -0.01em; }
+.lead { margin: 6px 0 0; color: var(--muted); }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 12px; align-items: center; }
+button {
+  font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+button.primary { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 600; }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+.seed { margin-left: auto; font-size: 13px; color: var(--muted); }
+.board { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 8px; overflow-x: auto; }
+svg { display: block; margin: 0 auto; }
+.name { font-size: 13px; font-weight: 600; fill: var(--ink); cursor: pointer; }
+.name.done { fill: var(--muted); }
+.slot { font-size: 13px; font-weight: 700; fill: var(--navy); }
+.slot-time { font-size: 12px; fill: var(--muted); }
+.rail { stroke: var(--rail); stroke-width: 3; stroke-linecap: round; }
+.rung { stroke: var(--rail); stroke-width: 3; stroke-linecap: round; }
+.trace { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.hint { font-size: 13px; color: var(--muted); margin: 8px 4px 0; }
+h2 { font-size: 18px; color: var(--navy); margin: 28px 0 8px; }
+table { border-collapse: collapse; width: 100%; max-width: 640px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--line); font-size: 14px; }
+th { background: var(--teal-soft); color: var(--ink); font-weight: 600; }
+td.empty { color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+.note { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { .trace { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>12/29 (화) 5분 시연 발표 순서 사다리타기</h1>
+  <p class="lead">발표는 14:00에 시작하고, 프로젝트마다 10분(시연 발표 5분 + 리뷰와 질문 5분)입니다. 이름을 누르면 그 사람의 사다리를 타고, 「모두 타기」를 누르면 남은 사람이 차례로 탑니다.</p>
+
+  <div class="controls">
+    <button class="primary" id="btnAll">모두 타기</button>
+    <button id="btnNext">한 명씩 타기</button>
+    <button id="btnNew">새 사다리 만들기</button>
+    <button id="btnCopy">이 사다리 링크 복사</button>
+    <span class="seed" id="seedLabel"></span>
+  </div>
+
+  <div class="board"><svg id="ladder" role="img" aria-label="발표 순서 사다리"></svg></div>
+  <p class="hint">사다리는 새로 만들 때마다 무작위로 바뀝니다. 「이 사다리 링크 복사」로 받은 주소를 열면 같은 사다리가 다시 나옵니다.</p>
+
+  <h2>발표 순서와 시간</h2>
+  <table>
+    <thead><tr><th>순서</th><th>시간</th><th>발표</th></tr></thead>
+    <tbody id="result"></tbody>
+  </table>
+  <p class="note">팀은 한 번에 발표합니다. 발표 준비는 「<a href="https://wild-mental.github.io/ax-wave-dx-project-wildmental/guides/checkpoint-demo-guide.html">프로젝트 진행 단계별 제출물과 5분 시연 발표 가이드</a>」에 있습니다.</p>
+</div>
+
+<script>
+(() => {
+  const PEOPLE = [
+    "오중엽 · 곽민소", "김지윤", "이예찬 · 이승원",
+    "남희현", "이다빈", "최상묵",
+    "양원모", "윤새롬", "임지수",
+    "정지원", "조윤하", "허지원",
+    "김정인", "이서윤", "김대현", "정종원", "신연호"
+  ];
+  const N = PEOPLE.length, ROWS = 30, COLW = 78, TOP = 64, ROWH = 19, BOTTOM = 56, PADX = 46;
+  const START_MIN = 14 * 60, SLOT_MIN = 10;
+  const W = PADX * 2 + COLW * (N - 1), H = TOP + ROWH * (ROWS + 1) + BOTTOM;
+  const svg = document.getElementById('ladder');
+  const NS = 'http://www.w3.org/2000/svg';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const time = k => { const m = START_MIN + SLOT_MIN * k; return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`; };
+  const color = i => `hsl(${Math.round(i * 360 / N)} 68% 46%)`;
+  const x = c => PADX + c * COLW;
+  const y = r => TOP + ROWH * (r + 1);
+
+  function mulberry32(a) {
+    return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  }
+  function newSeed() { const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0]; }
+
+  let seed, rungs, slots, done, queue, busy = false;
+
+  function build(s) {
+    seed = s >>> 0;
+    history.replaceState(null, '', '#s=' + seed);
+    document.getElementById('seedLabel').textContent = '사다리 번호 ' + seed;
+    const rnd = mulberry32(seed);
+    rungs = [];
+    for (let r = 0; r < ROWS; r++) {
+      const row = new Array(N - 1).fill(false);
+      for (let c = 0; c < N - 1; c++) if (!(c > 0 && row[c - 1]) && rnd() < 0.42) row[c] = true;
+      rungs.push(row);
+    }
+    slots = [...PEOPLE.keys()];
+    for (let k = N - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [slots[k], slots[j]] = [slots[j], slots[k]]; }
+    done = new Map();
+    queue = [...PEOPLE.keys()];
+    draw();
+    renderTable();
+    setButtons();
+  }
+
+  function route(start) {
+    let c = start; const pts = [[x(c), TOP]];
+    for (let r = 0; r < ROWS; r++) {
+      const yy = y(r);
+      if (c < N - 1 && rungs[r][c]) { pts.push([x(c), yy], [x(c + 1), yy]); c++; }
+      else if (c > 0 && rungs[r][c - 1]) { pts.push([x(c), yy], [x(c - 1), yy]); c--; }
+    }
+    pts.push([x(c), y(ROWS)]);
+    return { pts, end: c };
+  }
+
+  function el(tag, attrs, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function draw() {
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.setAttribute('width', W); svg.setAttribute('height', H);
+    svg.replaceChildren();
+    for (let c = 0; c < N; c++) svg.append(el('line', { class: 'rail', x1: x(c), y1: TOP, x2: x(c), y2: y(ROWS) }));
+    for (let r = 0; r < ROWS; r++) for (let c = 0; c < N - 1; c++)
+      if (rungs[r][c]) svg.append(el('line', { class: 'rung', x1: x(c), y1: y(r), x2: x(c + 1), y2: y(r) }));
+    svg.append(el('g', { id: 'traces' }));
+    PEOPLE.forEach((p, i) => {
+      const parts = p.split(' · ');
+      const t = el('text', { class: 'name', 'text-anchor': 'middle', x: x(i), y: parts.length > 1 ? TOP - 30 : TOP - 14, id: 'n' + i, tabindex: 0, role: 'button' });
+      parts.forEach((s, j) => t.append(el('tspan', { x: x(i), dy: j ? 16 : 0 }, s)));
+      t.addEventListener('click', () => go(i));
+      t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(i); } });
+      svg.append(t);
+      svg.append(el('text', { class: 'slot', 'text-anchor': 'middle', x: x(i), y: y(ROWS) + 22 }, `${slots[i] + 1}번`));
+      svg.append(el('text', { class: 'slot-time', 'text-anchor': 'middle', x: x(i), y: y(ROWS) + 40 }, time(slots[i])));
+    });
+  }
+
+  function go(i) {
+    if (busy || done.has(i)) return Promise.resolve();
+    busy = true; setButtons();
+    const { pts, end } = route(i);
+    const line = el('polyline', { class: 'trace', points: pts.map(p => p.join(',')).join(' '), stroke: color(i) });
+    document.getElementById('traces').append(line);
+    const len = line.getTotalLength();
+    line.style.strokeDasharray = len; line.style.strokeDashoffset = len;
+    const ms = reduce ? 0 : 1400;
+    line.getBoundingClientRect();
+    line.style.transition = `stroke-dashoffset ${ms}ms ease-in-out`;
+    line.style.strokeDashoffset = 0;
+    return new Promise(res => setTimeout(() => {
+      done.set(i, slots[end]);
+      queue = queue.filter(q => q !== i);
+      document.getElementById('n' + i).classList.add('done');
+      busy = false; renderTable(); setButtons(); res();
+    }, ms + 60));
+  }
+
+  async function all() { for (const i of [...queue]) await go(i); }
+
+  function renderTable() {
+    const byEnd = new Map([...done].map(([i, e]) => [e, i]));
+    const tb = document.getElementById('result'); tb.replaceChildren();
+    for (let k = 0; k < N; k++) {
+      const tr = document.createElement('tr');
+      const i = byEnd.get(k);
+      tr.innerHTML = `<td>${k + 1}번</td><td>${time(k)}~${time(k + 1)}</td>`;
+      const td = document.createElement('td');
+      if (i == null) { td.className = 'empty'; td.textContent = '—'; }
+      else { const d = document.createElement('span'); d.className = 'dot'; d.style.background = color(i); td.append(d, PEOPLE[i]); }
+      tr.append(td); tb.append(tr);
+    }
+  }
+
+  function setButtons() {
+    const left = queue.length > 0;
+    document.getElementById('btnAll').disabled = busy || !left;
+    document.getElementById('btnNext').disabled = busy || !left;
+    document.getElementById('btnNew').disabled = busy;
+  }
+
+  document.getElementById('btnAll').addEventListener('click', all);
+  document.getElementById('btnNext').addEventListener('click', () => queue.length && go(queue[0]));
+  document.getElementById('btnNew').addEventListener('click', () => build(newSeed()));
+  document.getElementById('btnCopy').addEventListener('click', async () => {
+    const b = document.getElementById('btnCopy');
+    try { await navigator.clipboard.writeText(location.href); b.textContent = '복사했습니다'; }
+    catch { prompt('이 주소를 복사하세요', location.href); }
+    setTimeout(() => { b.textContent = '이 사다리 링크 복사'; }, 1600);
+  });
+
+  const m = location.hash.match(/s=(\d+)/);
+  build(m ? Number(m[1]) : newSeed());
+})();
+</script>
+</body>
+</html>
