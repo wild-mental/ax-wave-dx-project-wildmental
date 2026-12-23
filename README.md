@@ -46,7 +46,7 @@
 | 12/22 (화) | 프로토타입 v1 버전 만들기 | 유저플로우가 확정되고, 핵심 흐름 하나가 클릭으로 처음부터 끝까지 이어짐 | `08`, `09`(화면 시안 비교 · v1 버전 공유 링크) | [프로토타입 v1 버전 시작 가이드](guides/prototype-v1-opening-guide.md) · [오후 미션과 사전 · 사후 Grip-it](guides/prototype-v1-afternoon-grip-it-guide.md) · [유저플로우와 길찾기 진입점 (정보 구조 C층)](templates/08-user-flow-navigation.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
 | 12/23 (수) | UI 고도화 · 프로토타입 v2 버전 만들기 · 교차 사용성 테스트 1차 | 색 · 글자 · UI 컴포넌트 규칙이 적용되고, 데이터 상태별 안내 화면(데이터가 없을 때 · 오류가 났을 때 · 처리가 끝났을 때)이 보강됨. 오전에 프로토타입을 다듬고, 오후 중 각자 작업 스케줄에 맞춰 교차 사용성 테스트 1차를 함. 칸반 보드에 **12/28 재가동 할 일 카드**를 남김 | `09`(v2 버전 공유 링크), `10`(과업 시나리오 · 1차 사용성 테스트 기록표) | [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) · [교차 사용성 테스트 기록표와 사용성 개선 이력](templates/10-cross-usability-test-fixes.md) · [칸반 보드 기록과 조별 체크인 가이드](guides/kanban-board-guide.md)의 「연휴 전 하루 일과 마무리」 |
 | 12/28 (월) | 교차 사용성 테스트 2차 · 프로토타입 v3 버전 만들기 | 수강생끼리 서로의 프로토타입을 바꿔 써 보며 사용성을 다시 확인하고, 1차 · 2차에서 나온 1·2순위 이슈를 고친 v3 버전과 사용성 개선 이력이 남음 | `10`(2차 기록표 · 사용성 개선 이력), `09`(v3 버전 공유 링크) | [교차 사용성 테스트 기록표와 사용성 개선 이력](templates/10-cross-usability-test-fixes.md) · [화면 시안 비교와 프로토타입 버전 기록](templates/09-prototype-versions.md) · [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) |
-| 12/29 (화) | 개발 인계용 화면 명세서 작성 · 5분 시연 발표 | 개발 인계용 화면 명세서를 완성하고, 5분 시연 발표(14:00 시작, 프로젝트마다 10분: 시연 발표 5분 + 리뷰와 질문 5분)를 마침. 발표 순서는 [사다리타기](https://wild-mental.github.io/ax-wave-dx-project-wildmental/presentation-order.html)로 정함 | `11`, `12`, 발표자료 링크 + **최종 제출**(진행한 내용 전체) | [개발 인계용 화면 명세서](templates/11-dev-handoff-screen-spec.md) · [5분 시연 발표 구성안](templates/12-demo-presentation-plan.md) |
+| 12/29 (화) | 개발 인계용 화면 명세서 작성 · 5분 시연 발표 | 개발 인계용 화면 명세서를 완성하고, 5분 시연 발표(14:00 시작, 프로젝트마다 10분: 시연 발표 5분 + 리뷰와 질문 5분)를 마침. 발표 순서와 시간은 [5분 시연 발표 방법과 순서](guides/demo-presentation-order-guide.md) | `11`, `12`, 발표자료 링크 + **최종 제출**(진행한 내용 전체) | [개발 인계용 화면 명세서](templates/11-dev-handoff-screen-spec.md) · [5분 시연 발표 구성안](templates/12-demo-presentation-plan.md) |
 
 12/24(목)부터 12/27(일)까지 4일은 수업이 없습니다. 12/23 (수) 하루 일과 마무리 조별 체크인에서 12/28 (월) 아침 첫 할 일과 연휴 중 과제(선택)를 칸반 할 일 카드로 남겨 두고, 12/28 (월) 하루 일과 시작 조별 체크인에서 그 카드부터 이어 갑니다.
 
@@ -87,6 +87,7 @@
 | [12/22 (화) 오후 미션: 에이전틱 생태계에서 남을 의미와 사전 · 사후 Grip-it](guides/prototype-v1-afternoon-grip-it-guide.md) | 12/22 (화) 오후, 그리고 프로토타입을 AI로 만들거나 고칠 때마다 |
 | [프로토타입 버전별 제작 목표와 자가 검토 기준](guides/prototype-criteria-guide.md) | 12/22~12/28 |
 | [프로젝트 진행 단계별 제출물과 5분 시연 발표 가이드](guides/checkpoint-demo-guide.md) | 날마다 하루 일과 마무리 전 |
+| [12/29 (화) 5분 시연 발표 방법과 순서](guides/demo-presentation-order-guide.md) | 12/29 (화) 발표 전, 내 발표 시간 확인 |
 | [OpenAI API 사용 요청 가이드](guides/openai-api-request-guide.md) | OpenAI API를 쓰고 싶을 때. 12/17 (목) 단계별 제출물과 함께 요청 |
 
 [templates]: https://github.com/wild-mental/ax-wave-dx-project-wildmental/tree/main/templates
