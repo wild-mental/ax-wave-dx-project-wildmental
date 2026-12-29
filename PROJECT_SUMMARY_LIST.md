@@ -37,12 +37,12 @@ DX 프로젝트에서 진행 중인 프로젝트를 한곳에 모은 공개 페�
 | 체크인 조2 | 양원모 | 톡모임장 — 생일, 연말 모임, 정기 모임 등 단톡방에서 모임 약속부터 정산까지 책임지는 AI 서비스 (범용 AI 에이전트와 다른, 카카오톡 부속 AI 서비스로서의 효용) | [0ne-more/dx-project-s2-demo](https://github.com/0ne-more/dx-project-s2-demo) |
 | | 윤새롬 | 유기농 한눈에 — 건강한 식재료 모아보기와 일반 식품 가격 비교 (인증 · 표시 기준별 모아 보기, 뉴스레터 큐레이션으로 추천 검증) | [yunrom/dx-project](https://github.com/yunrom/dx-project) |
 | | 임지수 | 성인 자녀의 부모님 디지털 리터러시 보조에서 생기는 한계점 보완 (효도 에이전트: 부모님의 자립성과 자녀의 안심을 나누는 역할 분할, 건강 · 경제적 혜택 · 사기 방지 · 절약 영역) | [arvo-stack/dx-project](https://github.com/arvo-stack/dx-project) |
-| 체크인 조3 | 정지원 | 통합 재고 시스템 [한정상품 재고 추적 시스템] (데이터 연동 대신 "내가 원하는 제품 위치 찾아주기" 같은 AI 비서형, 가져올 수 있는 리테일 데이터 범위 안에서 제공) | 아직 없음 |
+| 체크인 조3 | 정지원 | 여기있어 — 어느 편의점이 더 쌀까, 지금 근처에 있을까: 편의점 가격 비교와 찜 상품 입고 알림 앱 (특정 상품을 중심으로 여러 점포 재고를 한번에 확인해 헛걸음 방지, 실제 재고 연동 대신 공공데이터와 시연용 가상 값으로 UX 설계 시연) | 아직 없음 · [시연](https://yeogiisseo-demo.vercel.app) · [자동 시연](https://yeogiisseo-demo.vercel.app/show.html) |
 | | 조윤하 | Career Map — 직무 역량 개발 로드맵 및 학습 콘텐츠 추천 서비스 (직무 진단 문항 설계가 중심, 전통적인 직무명과 미래 변화 방향을 함께 보여 주기) | [stack1023/dx-project](https://github.com/stack1023/dx-project) |
 | | 허지원 | 메뉴 레시피 개발 교육 콘텐츠 제작 (배우기모드와 퀴즈게임모드, 레시피 제작 피드백, 바리스타 테스트) | [JiwonHeo01/dx_project](https://github.com/JiwonHeo01/dx_project) |
 | 체크인 조4 | 김정인 | 소냐(Sonia) — 정리하고 다시 보기 지친 링크를 맡기면, 사서가 정리하고 꺼내 주는 나만의 도서관 (사서에게 끌어다 놓는 자기주도 정보 인입, 넘치는 정보를 내 범위 안에서 제어하고 있다는 효용감) | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
 | | 이서윤 | 걸프 K-뷰티 메시지 진단: 현지 여성 소비자와 어긋나는 지점 찾기 (일반 위탁 현지화 VS 주도적 메시징 현지화, 라마단 캠페인과 최종 소비자까지 겨냥한 가상 제품 라인업 · 캐치프레이즈) | [sl212323/dx-project](https://github.com/sl212323/dx-project) |
-| | 김대현 | LabMate AI – 연구 및 업무를 지원하는 개인 맞춤형 AI 비서 (실험 중 음성 대화로 현황 확인, 화합물 구조 · 반응식 · 근거 논문을 화면에 함께 띄우는 연구자 특화 시연) | [BBanggum/dx-project](https://github.com/BBanggum/dx-project) |
+| | 김대현 | LabMate AI – 연구 및 업무를 지원하는 개인 맞춤형 AI 비서 (실험 에이전트 캐릭터 로토무와 카메라 손동작 연동, 문헌 연구 · 실험 누적 데이터, 비숙련 실험자 워크스루와 랩 동료 · 감독자 모니터링 관점에서 본 미래 랩실 UX) | [BBanggum/dx-project](https://github.com/BBanggum/dx-project) |
 | | 정종원 | 매장 방문 영업관리: 외식 매장과 정한 약속을 다음 방문까지 챙기는 서비스 (프랜차이즈 매장 현장 진단과 컨설팅, 기존 대비 개선 정도를 숫자로 제시) | [ahnbo2121/dx-project](https://github.com/ahnbo2121/dx-project) |
 | | 신연호 | 미정 | 아직 없음 |
 
