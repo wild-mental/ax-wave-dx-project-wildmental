@@ -37,7 +37,7 @@ DX 프로젝트에서 진행 중인 프로젝트를 한곳에 모은 공개 페�
 | 체크인 조2 | 양원모 | 톡모임장 — 생일, 연말 모임, 정기 모임 등 단톡방에서 모임 약속부터 정산까지 책임지는 AI 서비스 (범용 AI 에이전트와 다른, 카카오톡 부속 AI 서비스로서의 효용) | [0ne-more/dx-project-s2-demo](https://github.com/0ne-more/dx-project-s2-demo) |
 | | 윤새롬 | 유기농 한눈에 — 건강한 식재료 모아보기와 일반 식품 가격 비교 (인증 · 표시 기준별 모아 보기, 뉴스레터 큐레이션으로 추천 검증) | [yunrom/dx-project](https://github.com/yunrom/dx-project) |
 | | 임지수 | 성인 자녀의 부모님 디지털 리터러시 보조에서 생기는 한계점 보완 (효도 에이전트: 부모님의 자립성과 자녀의 안심을 나누는 역할 분할, 건강 · 경제적 혜택 · 사기 방지 · 절약 영역) | [arvo-stack/dx-project](https://github.com/arvo-stack/dx-project) |
-| 체크인 조3 | 정지원 | 여기있어 — 어느 편의점이 더 쌀까, 지금 근처에 있을까: 편의점 가격 비교와 찜 상품 입고 알림 앱 (특정 상품을 중심으로 여러 점포 재고를 한번에 확인해 헛걸음 방지, 실제 재고 연동 대신 공공데이터와 시연용 가상 값으로 UX 설계 시연) | 아직 없음 · [시연](https://yeogiisseo-demo.vercel.app) · [자동 시연](https://yeogiisseo-demo.vercel.app/show.html) |
+| 체크인 조3 | 정지원 | 여기있어 — 어느 편의점이 더 쌀까, 지금 근처에 있을까: 편의점 가격 비교와 찜 상품 입고 알림 앱 (특정 상품을 중심으로 여러 점포 재고를 한번에 확인해 헛걸음 방지, 실제 재고 연동 대신 공공데이터와 시연용 가상 값으로 UX 설계 시연) | [remvss/yeogiisseo](https://github.com/remvss/yeogiisseo) · [시연](https://yeogiisseo-demo.vercel.app) · [자동 시연](https://yeogiisseo-demo.vercel.app/show.html) |
 | | 조윤하 | Career Map — 직무 역량 개발 로드맵 및 학습 콘텐츠 추천 서비스 (직무 진단 문항 설계가 중심, 전통적인 직무명과 미래 변화 방향을 함께 보여 주기) | [stack1023/dx-project](https://github.com/stack1023/dx-project) |
 | | 허지원 | 메뉴 레시피 개발 교육 콘텐츠 제작 (배우기모드와 퀴즈게임모드, 레시피 제작 피드백, 바리스타 테스트) | [JiwonHeo01/dx_project](https://github.com/JiwonHeo01/dx_project) |
 | 체크인 조4 | 김정인 | 소냐(Sonia) — 정리하고 다시 보기 지친 링크를 맡기면, 사서가 정리하고 꺼내 주는 나만의 도서관 (사서에게 끌어다 놓는 자기주도 정보 인입, 넘치는 정보를 내 범위 안에서 제어하고 있다는 효용감) | [jii-drive/dx-project](https://github.com/jii-drive/dx-project) |
